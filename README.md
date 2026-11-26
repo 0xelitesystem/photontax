@@ -672,3 +672,7 @@ MIT. Copyright (c) 2026 RBL Industries LLC.
 
 The full licence text is in [LICENSE](LICENSE). The bundled Natural Earth data is public domain
 and carries no licence obligation of its own; see Third party notices above.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
