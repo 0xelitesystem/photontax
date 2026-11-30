@@ -71,7 +71,7 @@ const OUT = path.join(REPO, 'index.html');
  * allowlist to the hosts used in code. The page still makes ZERO third party requests before
  * the click.
  *
- * NOT AT THE REPO ROOT. `pregate.sh --flagship` permits exactly six files at the top level and
+ * NOT AT THE REPO ROOT. the publish check permits exactly six files at the top level and
  * fails on a seventh, so this lives one directory down, and `assets` is added to the scanned
  * directories in scripts/_shipped.mjs so all four gates read it like anything else that ships.
  */

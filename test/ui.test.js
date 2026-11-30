@@ -1171,7 +1171,7 @@ describe('the shipped page', () => {
 
   test('connect-src carries no quoted keyword, because the ship gate parser stops at a quote', async () => {
     const html = await readFile(PAGE, 'utf8');
-    // pregate.sh parses this directive with a character class that excludes an apostrophe, so a
+    // The publish check parses this directive with a character class that excludes an apostrophe, so a
     // leading 'self' truncates its match to nothing and it reads the page as declaring no hosts
     // at all. The local gate parses it correctly and would pass, which is precisely the kind of
     // disagreement between two checks that is discovered at ship time.
